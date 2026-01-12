@@ -1,0 +1,145 @@
+#header {
+	left: 0;
+	margin: 0;
+	padding: 0;
+	position: absolute;
+	top: 0;
+	width: 100%;
+	z-index: 1;
+}
+#header .head_slogan a {
+	color: #10808e;
+	text-decoration: none;
+}
+
+
+#header .phone_message {
+	background: url("../images/icons/phone_message_2bottom_blue.png") no-repeat scroll left top rgba(0, 0, 0, 0);
+	height: 81px;
+	margin-right: 2px;
+	margin-top: 62px;
+	margin-left: 64%;
+	width: 363px;
+	padding: 0 0 0 19px;
+}
+.bloginfo_name {
+	margin-top: 4px;
+}
+
+#header .site_title p {
+	font-size: 48px;
+	font-weight: 400;
+	margin-left: -8.5%;
+	width: 160%;
+}
+
+.mainmenu_content{
+
+	margin: 0;
+	padding: 0;
+	width: 100%;
+
+}
+nav#mainmenu ul {
+	padding: 0;
+	background: rgba(245, 249, 252, 0.7);
+	height: 73px;
+}
+
+nav#mainmenu ul li {
+	border: medium none;
+	float: left;
+	height: 73px;
+	line-height: 68px;
+	margin: 0;
+	padding: 5px 20px;
+	vertical-align: middle;
+	width: 20%;
+}
+
+nav#mainmenu ul li a{
+	color: black;
+	display: inline-block;
+	font-size: 24px;
+	line-height: 24px;
+	text-align: center;
+	width: 100%;
+	white-space: normal;
+}
+
+/*nav#mainmenu ul li:hover, nav#mainmenu ul li a:hover, nav#mainmenu li:hover > a, nav#mainmenu ul li.current-menu-item > a,*/
+/*nav#mainmenu ul li.current-menu-item,*/
+/*nav#mainmenu ul li.current_page_item > a, nav#mainmenu ul li.current-menu-parent > a,*/
+/*nav#mainmenu ul li.current_page_ancestor > a, nav#mainmenu ul li.current-menu-ancestor > a {*/
+
+nav#mainmenu ul li:hover,
+nav#mainmenu ul li.current-menu-item,
+nav#mainmenu ul li.current-menu-parent,
+nav#mainmenu ul li.current_page_ancestor {
+	background: #404040;
+}
+nav#mainmenu ul li a:hover, nav#mainmenu li:hover > a, nav#mainmenu ul li.current-menu-item > a,
+nav#mainmenu ul li.current_page_item > a, nav#mainmenu ul li.current-menu-parent > a,
+nav#mainmenu ul li.current_page_ancestor > a, nav#mainmenu ul li.current-menu-ancestor > a {
+	color: white;
+}
+
+.slide_showers{
+	margin: -100px auto 100px;
+}
+
+.pin-article .thmbnl_container .slide{
+	height: 575px;
+}
+
+.pin-article .thmbnl_container .page_title{
+	display: none;
+}
+
+.pin-article .thmbnl_container{
+	margin: 0;
+}
+
+nav#mainmenu {
+	margin: 0;
+}
+
+
+@media screen and (max-width: 800px) {
+	#header .phone_message {
+		margin-top: 10px;
+	}
+
+	nav#mainmenu ul li a {
+		font-size: 17px;
+	}
+	#header .site_title p {
+		width: 278%;
+		font-size: 37px;
+
+	}
+}
+
+
+@media screen and (max-width: 640px) {
+
+	#header .site_title p {
+		width: 290%;
+		font-size: 36px;
+		margin-left: 8px;
+	}
+	#header .phone_message {
+	}
+
+	#header .site_title{
+		margin-top: 15px;
+	}
+
+	nav#mainmenu ul li {
+		padding: 5px;
+	}
+	nav#mainmenu ul li a {
+		font-size: 17px;
+	}
+
+}
